@@ -30,6 +30,7 @@ The MVP uses local/demo data. A production architecture is outlined in the docum
 
 ## Documentation
 
+- [Developer Overview](docs/DEVELOPER_OVERVIEW.md)
 - [Concept](docs/CONCEPT.md)
 - [UX & Reveal Mechanic](docs/UX.md)
 - [Architecture](docs/ARCHITECTURE.md)
@@ -39,7 +40,8 @@ The MVP uses local/demo data. A production architecture is outlined in the docum
 - [Safety & Moderation](docs/SAFETY.md)
 - [Market & Differentiation](docs/MARKET.md)
 - [Roadmap](docs/ROADMAP.md)
-- [Open Source](CONTRIBUTING.md)
+- [Collaboration & intellectual property](COLLABORATION.md)
+- [Contribution notes](CONTRIBUTING.md) — read the collaboration terms before proposing any work.
 
 ## Future-by-Fie
 
