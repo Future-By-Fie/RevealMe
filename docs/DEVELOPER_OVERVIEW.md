@@ -123,8 +123,8 @@ A useful first technical discussion would be to design and test a server-authori
 
 This repository is public for viewing and evaluation. **No open-source license is currently granted.** Public visibility does not grant permission to copy, redistribute, modify or commercially exploit the code, documentation, designs, names or other original materials.
 
-The existing `CONTRIBUTING.md` describes the project as an “open” proof-of-concept and invites contributions. That wording conflicts with the collaboration terms in `COLLABORATION.md`, which require prior written agreement and state that no open-source license is granted. **The collaboration terms are the intended current permission boundary; the CONTRIBUTING wording should be reconciled before inviting external pull requests.**
+The `README.md`, `CONTRIBUTING.md` and `COLLABORATION.md` documents are aligned: the repository is available for viewing and evaluation, but no open-source license is granted. Public access does not authorize reuse or contributions. **Do not submit code, designs or other contributions before a collaboration arrangement has been agreed in writing.**
 
-Do not submit code, designs or other contributions before a collaboration arrangement has been agreed in writing. Ownership, licensing, confidentiality, compensation and commercial participation must be agreed separately before work begins.
+Ownership, licensing, confidentiality, compensation and commercial participation must be agreed separately in writing before work begins.
 
 See [Collaboration & intellectual property](../COLLABORATION.md). Third-party dependencies remain subject to their own licenses. This overview is informational and is not legal advice.
